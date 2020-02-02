@@ -1,5 +1,12 @@
 # Learning Resources
 
+## Pair Programming 
+
+* [Pair Programming Explained](https://engineering.shopify.com/blogs/engineering/pair-programming-explained)
+
+## Git
+* [Become a git guru.](https://www.atlassian.com/git/tutorials)
+
 ## PRs & Commit Messages
 
 ## Code Reviews
