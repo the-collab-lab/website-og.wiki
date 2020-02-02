@@ -8,8 +8,11 @@
 * [Become a git guru.](https://www.atlassian.com/git/tutorials)
 
 ## PRs & Commit Messages
+* [Writing Good Commit Messages: A Practical Guide](https://bolajiayodeji.com/writing-good-commit-messages-a-practical-guide-ck3izs56t00sed0s11z515m1j)
 
 ## Code Reviews
+* [A Guide to Mindful Communication in Code Reviews](https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e)
+* [The 10 commandments of navigating code reviews](https://techbeacon.com/app-dev-testing/10-commandments-navigating-code-reviews)
 
 ## React
 * [4 Examples of the useState Hook](https://daveceddia.com/usestate-hook-examples/)
