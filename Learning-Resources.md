@@ -16,8 +16,8 @@
 * [Why code reviews matter (and actually save time!)](https://www.atlassian.com/agile/software-development/code-reviews)
 * [Best Practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
 * [7 ways to uplevel your code review skills](https://blog.asana.com/2016/12/7-ways-to-uplevel-your-code-review-skills/#close)
-* [](https://blog.digitalocean.com/how-to-conduct-effective-code-reviews/)
-* [](https://google.github.io/eng-practices/review/reviewer/)
+* [How to Conduct Effective Code Reviews](https://blog.digitalocean.com/how-to-conduct-effective-code-reviews/)
+* [How to do a code review](https://google.github.io/eng-practices/review/reviewer/)
 
 
 ## React
