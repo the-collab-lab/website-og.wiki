@@ -38,6 +38,15 @@
 
 ## Accessibility
 
+* [WAI Intro to Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/)
+* [Web Content Accessibility Guidelines (WCAG) 2.0](https://www.w3.org/TR/WCAG20/)
+* [Microsoft’s Accessibility Insights](https://accessibilityinsights.io/) and [Inclusive Design](https://www.microsoft.com/design/inclusive/)
+* [Assistive Technology](https://accessibletech.org/assistive-technology/)
+* [axe](https://www.deque.com/axe/) & [jest-axe](https://github.com/nickcolley/jest-axe)
+* [What we found when we tested tools on the world’s least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
+* [Fable Tech Labs](https://www.makeitfable.com/)
+
+
 ## Testing
 * [How to know what to test](https://kentcdodds.com/blog/how-to-know-what-to-test)
 
