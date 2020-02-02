@@ -13,7 +13,7 @@
 ## Code Reviews
 * [A Guide to Mindful Communication in Code Reviews](https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e)
 * [The 10 commandments of navigating code reviews](https://techbeacon.com/app-dev-testing/10-commandments-navigating-code-reviews)
-* [](https://www.atlassian.com/agile/software-development/code-reviews)
+* [Why code reviews matter (and actually save time!)](https://www.atlassian.com/agile/software-development/code-reviews)
 * [](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
 * [](https://blog.asana.com/2016/12/7-ways-to-uplevel-your-code-review-skills/#close)
 * [](https://blog.digitalocean.com/how-to-conduct-effective-code-reviews/)
