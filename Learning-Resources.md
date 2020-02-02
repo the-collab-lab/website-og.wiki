@@ -3,6 +3,13 @@
 ## Pair Programming 
 
 * [Pair Programming Explained](https://engineering.shopify.com/blogs/engineering/pair-programming-explained)
+* [How remote pair programming works and why it can change your life](https://www.freecodecamp.org/news/how-remote-pair-programming-works-and-why-it-can-change-your-life-cd7b767dc60f/)
+* [10 Collaborative Coding Tools For Remote Pair Programming](https://www.ma-no.org/en/software/development/10-collaborative-coding-tools-for-remote-pair-programming)
+* [Promiscuous Pairing and Beginner’s Mind](http://csis.pace.edu/~grossman/dcs/XR4-PromiscuousPairing.pdf)
+* [About Pair Programming](https://dev.to/flippedcoding/about-pair-programming-1m07)
+* [How to do Pair Programming the Wrong Way](https://hackernoon.com/how-to-do-pair-programming-wrong-dab72fd15bef)
+* [The Power of Pair Programming Lies in the Execution](https://medium.com/free-code-camp/the-power-of-pair-programming-lies-on-the-execution-a27938447994)
+
 
 ## Git
 * [Become a git guru.](https://www.atlassian.com/git/tutorials)
