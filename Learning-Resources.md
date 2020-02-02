@@ -29,4 +29,9 @@
 ## Mentoring
 * [How to Build a Great Relationship with a Mentor](https://hbr.org/2020/01/how-to-build-a-great-relationship-with-a-mentor)
 
+## Accessibility
+
+## Testing
+* [How to know what to test](https://kentcdodds.com/blog/how-to-know-what-to-test)
+
 ## Other
